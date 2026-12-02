@@ -1,6 +1,3 @@
-// LIA FINAL PROJECT
-// Motion Graphics Card Animations
-
 const cards = document.querySelectorAll(".card");
 
 const reducedMotion = window.matchMedia(
